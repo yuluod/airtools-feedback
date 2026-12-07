@@ -2,6 +2,34 @@
 
 All notable changes to this project will be documented in this file.
 
+## [v0.5.1]
+
+Added global clipboard inspection, tool search, Image Frames, and Text Escaper, with improvements to JSON, URLs, and large files.
+
+### New Features
+
+- Inspect your clipboard with a global shortcut, send its contents to a tool, or copy the result and return to the previous app. A keyboard shortcut also toggles the new tool search dialog.
+- The new Image Frames tool includes cinema, film, instant photo, and retro iMac templates. Search templates, fine-tune frames, undo or redo edits, export PNGs, and edit watermarks populated from photo metadata directly in the preview.
+- Text Escaper encodes and decodes HTML entities and backslash escapes. Line Dedup supports natural sorting and lets you deduplicate lines independently of sorting.
+- The Diff tool has a structured JSON mode. URL Parser can edit query parameters and rebuild the URL while preserving order, duplicates, and existing entries with empty keys or values.
+- File Hash compares SHA-256 for two files added together or individually. The desktop app streams gigabyte-sized files, shows progress, and supports cancellation.
+- Eight more tools accept text from external links. System Monitor has a background collection switch, and restoring a backup applies the imported setting.
+
+### Improvements
+
+- JSON formatting and JSONPath queries preserve numeric precision. JSONPath syntax errors use localized messages, and high-precision numbers unrelated to a filter no longer block it.
+- The desktop app validates JSON Schema in the native backend and renders HTML and Mermaid previews using a dedicated app protocol.
+- Image Frames, QR codes, and Mermaid diagrams reuse rendered images when copying, reducing the cost of transferring large images to the native clipboard.
+- AI generation tries the Responses API first and improves compatibility with reasoning models.
+- Refined home category transitions, sidebar selection, and settings styling. Tabs support keyboard navigation and respect reduced-motion preferences, and keyboard focus is easier to see.
+
+### Fixes
+
+- Image compression no longer exports an earlier image's dimensions after a switch, and stale image tasks no longer overwrite newer results. Fixed Image Base64 uploads and layout and export-size issues in Image Frames.
+- Fixed blocked Mermaid previews and export issues, clarified Curl Converter initialization timeouts, and fixed overflow from long JWT claims, long URL query parameters, and YAML/JSON options in narrow windows.
+- JSON Tree supports primitive root values. TOML-to-JSON conversion reports an error for non-finite numbers. Diff reports when it reaches a time or edit-length limit.
+- An empty clipboard now shows an empty state. External links receive stricter input validation, and frontend and backend dependencies have been updated to address known security issues.
+
 ## [v0.5.0]
 
 Added a Pixel theme, improved theme consistency and in-app updates, and strengthened settings and local data reliability
