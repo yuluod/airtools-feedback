@@ -1,0 +1,28 @@
+name: 感想・質問（日本語）
+description: ご感想や公開してもよい質問を投稿します。
+labels:
+  - question
+body:
+  - type: markdown
+    attributes:
+      value: |-
+        **Issue と添付ファイルは公開されます。** 本文、画像、ログから個人情報、注文情報、ライセンスキー、API キー、トークンを削除してください。入力例には架空のデータをお使いください。
+
+        注文、返金、ライセンスについては[サポート](https://airtools.app/ja/support)をご覧いただくか、support@airtools.app までメールでお問い合わせください。
+  - type: textarea
+    id: content
+    attributes:
+      label: ご感想・ご質問
+      description: 試した操作や、使いやすかった点、わかりにくかった点をお聞かせください。
+    validations:
+      required: true
+  - type: input
+    id: area
+    attributes:
+      label: ツール名・機能名・ページ名
+      placeholder: 例：JSON 整形、設定、ダウンロードページ
+  - type: input
+    id: version
+    attributes:
+      label: AirTools またはブラウザーのバージョン
+      description: アプリの場合は「設定 → 概要」に表示されるバージョン、サイトの場合はブラウザー名とバージョンを入力してください。

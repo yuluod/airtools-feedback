@@ -1,59 +1,39 @@
-name: "💡 Feature Request (中文)"
-description: 提出你希望 AirTools 支持的新功能或体验优化
-labels: ["enhancement"]
+name: 功能建议（简体中文）
+description: 建议新增工具，或改进客户端和官网体验。
+labels:
+  - enhancement
 body:
-  - type: dropdown
-    id: language
-    attributes:
-      label: Language / 语言
-      description: Please select your preferred language / 请选择您偏好的语言
-      options:
-        - English
-        - 中文 (Chinese)
-    validations:
-      required: true
-
   - type: markdown
     attributes:
-      value: |
-        欢迎提出你的想法！不需要写得很正式，只要能说明「要解决什么问题」即可。
+      value: |-
+        **Issue 和附件会公开显示。** 请从正文、截图和日志中移除个人信息、订单详情、激活码、API 密钥和令牌。示例数据请用虚构内容。
 
-  - type: input
-    id: version
-    attributes:
-      label: 当前使用的 AirTools 版本
-      placeholder: "例如：0.1.6"
-    validations:
-      required: false
-
+        订单、退款或授权问题请通过[支持中心](https://airtools.app/support)联系，或发邮件至 support@airtools.app。
   - type: textarea
     id: problem
     attributes:
-      label: 你想解决的问题 / 使用场景
-      placeholder: "例如：经常需要对两个 JSON 做结构对比，希望能更快看出差异。"
+      label: 你想完成什么任务？
+      description: 请描述使用场景和遇到的困难。
     validations:
       required: true
-
   - type: textarea
     id: proposal
     attributes:
-      label: 你期望的功能 / 行为
-      placeholder: "例如：提供一个“双栏 diff” 工具，可以高亮显示结构差异。"
+      label: 希望如何改进？
+      description: 可以举一个例子说明你想得到的结果。
     validations:
       required: true
-
+  - type: input
+    id: area
+    attributes:
+      label: 工具、功能或官网页面
+      placeholder: 例如 JSON 格式化、设置、官网下载页
   - type: textarea
     id: alternatives
     attributes:
-      label: 你目前的替代方案（如果有）
-      placeholder: "例如：现在是用某某网站/其他工具凑合，但体验不太好。"
-    validations:
-      required: false
-
-  - type: textarea
-    id: extra
+      label: 现有解决办法或补充示例
+  - type: input
+    id: version
     attributes:
-      label: 其他补充
-      placeholder: "任何你觉得有用的信息、草图、链接等。"
-    validations:
-      required: false
+      label: AirTools 或浏览器版本
+      description: 客户端问题请填写「设置 → 关于」中的完整版本号。官网问题请填写浏览器名称和版本。

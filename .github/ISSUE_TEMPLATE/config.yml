@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Support for orders and licenses
+    url: https://airtools.app/en/support
+    about: For refunds, invoices, or activation help, email support@airtools.app privately.
+  - name: 订单与授权支持
+    url: https://airtools.app/support
+    about: 退款、发票、激活和授权恢复请发邮件至 support@airtools.app，请勿公开订单信息。
+  - name: 注文・ライセンスのサポート
+    url: https://airtools.app/ja/support
+    about: 返金、請求書、有効化、復元については support@airtools.app までメールでお問い合わせください。

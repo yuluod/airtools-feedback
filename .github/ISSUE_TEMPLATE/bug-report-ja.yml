@@ -1,0 +1,77 @@
+name: 不具合の報告（日本語）
+description: アプリや公式サイトの不具合を報告します。
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |-
+        **Issue と添付ファイルは公開されます。** 本文、画像、ログから個人情報、注文情報、ライセンスキー、API キー、トークンを削除してください。入力例には架空のデータをお使いください。
+
+        注文、返金、ライセンスについては[サポート](https://airtools.app/ja/support)をご覧いただくか、support@airtools.app までメールでお問い合わせください。
+  - type: dropdown
+    id: surface
+    attributes:
+      label: どこで発生しましたか？
+      options:
+        - アプリ・正式版
+        - アプリ・ベータ版
+        - アプリ・配布チャネル不明
+        - 公式サイト
+    validations:
+      required: true
+  - type: input
+    id: area
+    attributes:
+      label: ツール名・機能名・ページ名
+      placeholder: 例：JSON 整形、設定、ダウンロードページ
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: AirTools またはブラウザーのバージョン
+      description: アプリの場合は「設定 → 概要」に表示されるバージョン、サイトの場合はブラウザー名とバージョンを入力してください。確認できない場合は「不明」とご記入ください。
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: OS とバージョン
+      placeholder: Windows 11 / macOS 15 / Ubuntu 24.04 / iOS / Android
+    validations:
+      required: true
+  - type: dropdown
+    id: architecture
+    attributes:
+      label: CPU アーキテクチャ
+      options:
+        - x64 (Intel / AMD)
+        - ARM64 (Apple Silicon / Windows on ARM / Linux ARM64)
+        - その他・不明
+  - type: textarea
+    id: steps
+    attributes:
+      label: 再現手順
+      placeholder: |-
+        1. …を開く
+        2. …を入力する
+        3. …をクリックする
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 実際の動作
+      description: エラーが出た場合は、機密情報を伏せてメッセージを記載してください。
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期待した動作
+  - type: textarea
+    id: extra
+    attributes:
+      label: スクリーンショット・入力例
+      description: 添付前に個人情報や機密情報を隠してください。

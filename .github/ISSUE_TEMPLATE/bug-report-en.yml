@@ -1,93 +1,77 @@
-name: "🐞 Bug Report"
-description: Report issues or unexpected behavior when using AirTools
-labels: ["bug"]
+name: Report a bug (English)
+description: Report a problem with the desktop app or website.
+labels:
+  - bug
 body:
-  - type: dropdown
-    id: language
-    attributes:
-      label: Language / 语言
-      description: Please select your preferred language / 请选择您偏好的语言
-      options:
-        - English
-        - 中文 (Chinese)
-    validations:
-      required: true
-
   - type: markdown
     attributes:
-      value: |
-        Thanks for reporting a bug! Please fill out this template as completely as possible to help us identify the issue faster.
+      value: |-
+        **This issue and its attachments are public.** Remove personal data, order details, license keys, API keys, and tokens from text, screenshots, and logs. Use fictional examples.
 
+        For orders, refunds, or licensing, [contact support](https://airtools.app/en/support) by email at support@airtools.app.
+  - type: dropdown
+    id: surface
+    attributes:
+      label: Where did this happen?
+      options:
+        - Desktop app · Stable
+        - Desktop app · Beta
+        - Desktop app · Unknown channel
+        - Website
+    validations:
+      required: true
+  - type: input
+    id: area
+    attributes:
+      label: Tool, feature, or website page
+      placeholder: JSON formatter, Settings, or the download page
+    validations:
+      required: true
   - type: input
     id: version
     attributes:
-      label: AirTools Version
-      description: The version number you see in the app, e.g. 0.1.6
-      placeholder: "0.1.6"
+      label: AirTools or browser version
+      description: For the app, copy the full version from Settings → About. For the website, enter the browser name and version. If unavailable, enter “Unknown”.
     validations:
       required: true
-
-  - type: dropdown
+  - type: input
     id: os
     attributes:
-      label: Operating System
+      label: Operating system and version
+      placeholder: Windows 11 / macOS 15 / Ubuntu 24.04 / iOS / Android
+    validations:
+      required: true
+  - type: dropdown
+    id: architecture
+    attributes:
+      label: CPU architecture
       options:
-        - macOS
-        - Windows
-        - Linux
-        - Other
-    validations:
-      required: true
-
-  - type: input
-    id: os_version
-    attributes:
-      label: OS Version
-      placeholder: "e.g.: macOS 15.0 / Windows 11 23H2 / Ubuntu 24.04"
-    validations:
-      required: false
-
-  - type: textarea
-    id: summary
-    attributes:
-      label: Problem Summary
-      placeholder: "Brief description of the issue, e.g.: JSON formatting results in empty content"
-    validations:
-      required: true
-
+        - x64 (Intel / AMD)
+        - ARM64 (Apple Silicon / Windows on ARM / Linux ARM64)
+        - Other or unknown
   - type: textarea
     id: steps
     attributes:
-      label: Steps to Reproduce
-      description: Please provide steps that can reproduce the issue
-      placeholder: |
-        1. Open XXX tool
-        2. Input/paste ...
-        3. Click "Format"
-        4. The result is ...
+      label: Steps to reproduce
+      placeholder: |-
+        1. Open…
+        2. Enter…
+        3. Click…
     validations:
       required: true
-
-  - type: textarea
-    id: expected
-    attributes:
-      label: Expected Behavior
-      placeholder: "What did you expect to happen?"
-    validations:
-      required: false
-
   - type: textarea
     id: actual
     attributes:
-      label: Actual Behavior
-      placeholder: "What actually happened? You can include error messages here."
+      label: What happened?
+      description: Include the exact error message after removing private details.
     validations:
-      required: false
-
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
   - type: textarea
     id: extra
     attributes:
-      label: Additional Information / Screenshots
-      description: "Optional: Screenshots, screen recordings, sample input, etc."
-    validations:
-      required: false
+      label: Screenshots or sample input
+      description: Check attachments for sensitive details before uploading.

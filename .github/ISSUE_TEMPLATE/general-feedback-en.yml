@@ -1,34 +1,28 @@
-name: "💬 General Feedback / Questions"
-description: Share usage experience, simple ideas, or ask questions about features
-labels: ["feedback"]
+name: Feedback or question (English)
+description: Share your experience or ask a public question.
+labels:
+  - question
 body:
-  - type: dropdown
-    id: language
+  - type: markdown
     attributes:
-      label: Language / 语言
-      description: Please select your preferred language / 请选择您偏好的语言
-      options:
-        - English
-        - 中文 (Chinese)
-    validations:
-      required: true
+      value: |-
+        **This issue and its attachments are public.** Remove personal data, order details, license keys, API keys, and tokens from text, screenshots, and logs. Use fictional examples.
 
+        For orders, refunds, or licensing, [contact support](https://airtools.app/en/support) by email at support@airtools.app.
   - type: textarea
     id: content
     attributes:
-      label: Feedback / Question
-      placeholder: |
-        This could be:
-        - Overall experience with a specific tool
-        - What you think works well / could be improved
-        - Unsure how to use a feature and want a simple explanation
+      label: Feedback or question
+      description: What did you try? What worked well or felt confusing?
     validations:
       required: true
-
+  - type: input
+    id: area
+    attributes:
+      label: Tool, feature, or website page
+      placeholder: JSON formatter, Settings, or the download page
   - type: input
     id: version
     attributes:
-      label: Current AirTools Version (optional)
-      placeholder: "e.g.: 0.1.6"
-    validations:
-      required: false
+      label: AirTools or browser version
+      description: For the app, copy the full version from Settings → About. For the website, enter the browser name and version.

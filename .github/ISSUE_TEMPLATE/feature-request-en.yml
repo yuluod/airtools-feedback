@@ -1,59 +1,39 @@
-name: "💡 Feature Request"
-description: Suggest new features or experience improvements for AirTools
-labels: ["enhancement"]
+name: Request a feature (English)
+description: Suggest a new tool or an improvement to the app or website.
+labels:
+  - enhancement
 body:
-  - type: dropdown
-    id: language
-    attributes:
-      label: Language / 语言
-      description: Please select your preferred language / 请选择您偏好的语言
-      options:
-        - English
-        - 中文 (Chinese)
-    validations:
-      required: true
-
   - type: markdown
     attributes:
-      value: |
-        Welcome to share your ideas! No need to be formal, just explain "what problem you want to solve".
+      value: |-
+        **This issue and its attachments are public.** Remove personal data, order details, license keys, API keys, and tokens from text, screenshots, and logs. Use fictional examples.
 
-  - type: input
-    id: version
-    attributes:
-      label: Current AirTools Version
-      placeholder: "e.g.: 0.1.6"
-    validations:
-      required: false
-
+        For orders, refunds, or licensing, [contact support](https://airtools.app/en/support) by email at support@airtools.app.
   - type: textarea
     id: problem
     attributes:
-      label: Problem / Use Case You Want to Solve
-      placeholder: "e.g.: I often need to compare the structure of two JSON files and want to see differences more quickly."
+      label: What are you trying to do?
+      description: Describe your workflow and where you get stuck.
     validations:
       required: true
-
   - type: textarea
     id: proposal
     attributes:
-      label: Expected Feature / Behavior
-      placeholder: "e.g.: Provide a 'dual-pane diff' tool that highlights structural differences."
+      label: What change would help?
+      description: A short example of the desired result is enough.
     validations:
       required: true
-
+  - type: input
+    id: area
+    attributes:
+      label: Tool, feature, or website page
+      placeholder: JSON formatter, Settings, or the download page
   - type: textarea
     id: alternatives
     attributes:
-      label: Current Workaround (if any)
-      placeholder: "e.g.: Currently using some website/other tool, but the experience is not great."
-    validations:
-      required: false
-
-  - type: textarea
-    id: extra
+      label: Current workaround or examples
+  - type: input
+    id: version
     attributes:
-      label: Additional Information
-      placeholder: "Any useful information, sketches, links, etc."
-    validations:
-      required: false
+      label: AirTools or browser version
+      description: For the app, copy the full version from Settings → About. For the website, enter the browser name and version.

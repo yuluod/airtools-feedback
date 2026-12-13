@@ -1,93 +1,77 @@
-name: "🐞 Bug Report (中文)"
-description: 报告使用 AirTools 过程中的问题或异常行为
-labels: ["bug"]
+name: 报告 Bug（简体中文）
+description: 反馈客户端或官网出现的异常。
+labels:
+  - bug
 body:
-  - type: dropdown
-    id: language
-    attributes:
-      label: Language / 语言
-      description: Please select your preferred language / 请选择您偏好的语言
-      options:
-        - English
-        - 中文 (Chinese)
-    validations:
-      required: true
-
   - type: markdown
     attributes:
-      value: |
-        感谢反馈 Bug！请尽量按照模板填写，有助于更快定位问题。
+      value: |-
+        **Issue 和附件会公开显示。** 请从正文、截图和日志中移除个人信息、订单详情、激活码、API 密钥和令牌。示例数据请用虚构内容。
 
+        订单、退款或授权问题请通过[支持中心](https://airtools.app/support)联系，或发邮件至 support@airtools.app。
+  - type: dropdown
+    id: surface
+    attributes:
+      label: 问题出现在哪里？
+      options:
+        - 客户端 · 正式版
+        - 客户端 · 测试版
+        - 客户端 · 不确定版本渠道
+        - 官网
+    validations:
+      required: true
+  - type: input
+    id: area
+    attributes:
+      label: 工具、功能或官网页面
+      placeholder: 例如 JSON 格式化、设置、官网下载页
+    validations:
+      required: true
   - type: input
     id: version
     attributes:
-      label: AirTools 版本
-      description: 在应用中看到的版本号，例如 0.1.6
-      placeholder: "0.1.6"
+      label: AirTools 或浏览器版本
+      description: 客户端问题请填写「设置 → 关于」中的完整版本号。官网问题请填写浏览器名称和版本。无法查看时可填「未知」。
     validations:
       required: true
-
-  - type: dropdown
+  - type: input
     id: os
     attributes:
-      label: 操作系统
+      label: 操作系统及版本
+      placeholder: Windows 11 / macOS 15 / Ubuntu 24.04 / iOS / Android
+    validations:
+      required: true
+  - type: dropdown
+    id: architecture
+    attributes:
+      label: CPU 架构
       options:
-        - macOS
-        - Windows
-        - Linux
-        - 其他
-    validations:
-      required: true
-
-  - type: input
-    id: os_version
-    attributes:
-      label: 操作系统版本
-      placeholder: "例如：macOS 15.0 / Windows 11 23H2 / Ubuntu 24.04"
-    validations:
-      required: false
-
-  - type: textarea
-    id: summary
-    attributes:
-      label: 问题简要描述
-      placeholder: "一句话说明问题现象，例如：JSON 格式化后内容为空"
-    validations:
-      required: true
-
+        - x64 (Intel / AMD)
+        - ARM64 (Apple Silicon / Windows on ARM / Linux ARM64)
+        - 其他或不确定
   - type: textarea
     id: steps
     attributes:
       label: 复现步骤
-      description: 请尽量给出可以复现问题的步骤
-      placeholder: |
-        1. 打开 XXX 工具
-        2. 输入/粘贴 ...
-        3. 点击 “格式化”
-        4. 看到的结果是 ...
+      placeholder: |-
+        1. 打开…
+        2. 输入…
+        3. 点击…
     validations:
       required: true
-
-  - type: textarea
-    id: expected
-    attributes:
-      label: 期望行为
-      placeholder: "你期望看到的结果是什么？"
-    validations:
-      required: false
-
   - type: textarea
     id: actual
     attributes:
-      label: 实际行为
-      placeholder: "实际发生了什么？如果有报错信息也可以贴在这里。"
+      label: 实际结果
+      description: 如有报错，请移除敏感信息后附上提示原文。
     validations:
-      required: false
-
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 预期结果
   - type: textarea
     id: extra
     attributes:
-      label: 补充信息 / 截图
-      description: 可选：截图、录屏链接、示例输入等
-    validations:
-      required: false
+      label: 截图或示例输入
+      description: 请在上传前检查附件并遮盖敏感信息。
